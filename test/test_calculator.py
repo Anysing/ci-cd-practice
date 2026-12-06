@@ -1,4 +1,4 @@
-from app.calculator import add,sub
+from app.calcutor import add,sub
 
 
 def test_add():
