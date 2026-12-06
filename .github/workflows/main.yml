@@ -24,4 +24,4 @@ jobs:
 
       - name: Run unit test
         run: |
-          python test/test_calculator.py
+          python -m pytest
