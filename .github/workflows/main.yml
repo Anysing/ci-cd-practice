@@ -24,4 +24,5 @@ jobs:
 
       - name: Run unit test
         run: |
+          cd test
           python test_calculator.py
